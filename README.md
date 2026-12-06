@@ -51,6 +51,16 @@ My notes while learning git and GitHub.
 | `git push` | Uploads my new commits to GitHub. |
 | `git push -u origin main` | First push of a branch: uploads it and remembers `origin main`, so later plain `git push` works. |
 
+### Branches
+
+| Command | What it does |
+|---|---|
+| `git branch` | Lists local branches (`*` = the one I'm on). |
+| `git switch -c <name>` | Creates a new branch and switches to it. |
+| `git switch <name>` | Switches to an existing branch. |
+| `git merge <name>` | Brings that branch's commits into the branch I'm on. |
+| `git branch -d <name>` | Deletes a branch whose work has been merged (refuses if it isn't). |
+
 ### The daily loop
 
 ```
@@ -78,6 +88,8 @@ My repo is a **photo album** of my project. Each commit is a photo in the album.
 | **Stage** | `git add` | **Choosing what goes in the frame** of the next photo. Some things can stay out of shot. |
 | **Commit** | `git commit -m "..."` | **Taking the photo** and writing a caption on the back. It goes into my album for good. |
 | **View history** | `git log` | **Flipping back through the album**: every photo, newest first, with captions. |
+| **Branch** | `git switch -c` | **Making a side album**: copy the album as it is and add new photos to the copy without touching the main one. |
+| **Merge** | `git merge` | **Gluing the side album's new photos into the main album.** |
 | **Push** | `git push` | **Mailing copies of my new photos** to the shared album kept at GitHub's office. |
 | **The remote** | `origin` | The **address on the envelope**: which shared album to send photos to (or collect them from). |
 | **`-u`** | `git push -u origin main` | **Saving that address in my contacts**, so next time I just say "mail it". |
