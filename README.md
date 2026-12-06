@@ -85,3 +85,9 @@ My repo is a **photo album** of my project. Each commit is a photo in the album.
 **Why stage and commit separately?** So I can take several focused photos ("Fix bug", "Tidy formatting") instead of one blurry photo of everything.
 
 **Key point:** `commit` saves on **my computer**; `push` sends to **GitHub**; `pull` brings GitHub's changes **to my computer**.
+
+## My progress
+
+- [x] Lesson 1: Setup and clone
+- [x] Lesson 2: First commit and push
+- [x] Lesson 3: Pull, diff, commit, push
