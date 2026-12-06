@@ -91,3 +91,4 @@ My repo is a **photo album** of my project. Each commit is a photo in the album.
 - [x] Lesson 1: Setup and clone
 - [x] Lesson 2: First commit and push
 - [x] Lesson 3: Pull, diff, commit, push
+- [x] Lesson 4: Branches
